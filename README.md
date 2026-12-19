@@ -29,12 +29,10 @@
 
 ## 安装
 
-官方发布仓库：<https://github.com/ZZZdragondYNGPHX/VeriWeave>
+仓库地址：<https://github.com/ZZZdragondYNGPHX/VeriWeave>
 
 - **酒馆一键安装**：在 SillyTavern「扩展 → 安装扩展」中填入上方仓库地址并刷新页面即可（无需安装 Server Plugin）。
-- **手动安装**：将本仓库目录放入 `public/scripts/extensions/third-party/VeriWeave` 并刷新页面。
-
-> 本仓库为 VeriWeave 官方发行仓库，仅包含运行所需的构建产物与清单文件，支持通过 SillyTavern 直接安装与更新。
+- **手动安装**：将仓库目录放入 `public/scripts/extensions/third-party/VeriWeave` 并刷新页面。
 
 ---
 
