@@ -1,0 +1,16 @@
+{
+  "display_name": "VeriWeave",
+  "loading_order": 110,
+  "requires": [],
+  "optional": [],
+  "js": "dist/index.js",
+  "css": "",
+  "author": "VeriWeave",
+  "version": "0.1.0",
+  "homePage": "https://github.com/ZZZdragondYNGPHX/VeriWeave",
+  "hooks": {
+    "disable": "onDisable",
+    "delete": "onUninstall"
+  },
+  "auto_update": false
+}
